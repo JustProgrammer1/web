@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 10px;
+    }
+    div {
+        border: 2px solid black;
+        height: 50vh;
+        width: 80vh;
+    }
+</style>
+<body>
+    <h1>TEXTO</h1>
+    <div tabindex="0" id="txt">Hoje é um doia de um novo dia de um dia</div>
+    <div id="status" style="border: 1px solid black; height: 1rem;"></div>
+
+    <script>
+        var tecla;
+        let txt = document.querySelector("#txt")
+        let status = document.querySelector("#status")
+
+        txt.addEventListener(`keypress`, (a)=> {
+            tecla = a
+            txt.innerHTML+= a.key
+        })
+        txt.addEventListener(`keydown`, (e)=>)
+    </script>
+</body>
+</html>
