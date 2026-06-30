@@ -1,0 +1,7 @@
+O PHP é executado no navegador assim como o JavaScript?
+
+Não.
+
+JavaScript roda no navegador do usuário (lado do cliente).
+
+PHP roda no servidor. O servidor processa o PHP, gera HTML (ou outro resultado) e envia isso para o navegador. O usuário não vê o código PHP, só o resultado.

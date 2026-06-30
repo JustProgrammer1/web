@@ -1,0 +1,17 @@
+Quais são as tags usadas para definição de código PHP?
+
+A tag principal é <?php ... ?> (abre e fecha o bloco de código PHP).
+
+Também existem:
+- <?= ... ?>  (atalho para echo)
+- <? ... ?>    (tag curta, só funciona se estiver habilitada no php.ini)
+
+Exemplo:
+
+<?php
+    echo "Olá, mundo!";
+?>
+
+Ou com a tag curta de echo:
+
+<?= "Olá, mundo!" ?>
